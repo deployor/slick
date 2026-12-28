@@ -53,6 +53,7 @@ export const PLUGINS = [
   'PrivateChannelMapper',
   'QuickJoin',
   'QuietSpotify',
+  'QuoteMessage',
   'ReplyActions',
   'RestrictedChannelWarning',
   'RichBlocks',
@@ -66,6 +67,7 @@ export const PLUGINS = [
   'Snappy',
   'StreamerMode',
   'SwipeActions',
+  'Unsubscribe',
   'UserPronouns',
   'WhoReacted',
 ] as const;
